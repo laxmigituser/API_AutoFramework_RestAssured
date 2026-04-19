@@ -1,0 +1,12 @@
+{
+  "orders": [
+    {
+      "orderId": 1001,
+      "status": "CREATED"
+    },
+    {
+      "orderId": 1002,
+      "status": "SHIPPED"
+    }
+  ]
+}

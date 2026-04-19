@@ -1,0 +1,13 @@
+{
+  "orderId": 1001,
+  "status": "CREATED",
+  "customer": {
+    "name": "John Doe"
+  },
+  "items": [
+    {
+      "name": "Laptop",
+      "price": 800
+    }
+  ]
+}
